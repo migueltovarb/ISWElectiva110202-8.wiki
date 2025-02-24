@@ -68,4 +68,7 @@ El sistema debe enviar notificaciones al cliente en diferentes etapas del proces
 - Actualizaciones frecuentes para corregir errores y mejorar la seguridad.
 - Soporte técnico para clientes y administradores.
 
+### LINK MIRO USERSTORY MAPPING
+https://miro.com/app/board/uXjVIaNe180=/?share_link_id=220942110975
+
 
