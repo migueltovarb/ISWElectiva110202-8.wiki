@@ -240,4 +240,7 @@ MANTENIMIENTO Y SOPORTE
 | **Respuesta** | **Medida de respuesta** |
 | Atención a consultas y problemas mediante chat en vivo, correo electrónico y asistencia telefónica, con resolución rápida de incidencias. | menos de dos segundos  |
 
+### LINK ÁRBOL DE UTILIDAD
+https://miro.com/app/board/uXjVIaSSaz8=/?share_link_id=826671024581
+
 
