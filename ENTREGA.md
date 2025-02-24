@@ -21,6 +21,26 @@
 | [H017](https://github.com/migueltovarb/ISWElectiva110202-8/issues/17) | Confirmación del pedido |
 | [H018](https://github.com/migueltovarb/ISWElectiva110202-8/issues/18) | Notificación de pedido listo para recoger o enviar |
 | [H019](https://github.com/migueltovarb/ISWElectiva110202-8/issues/19) | Notificación de cambios en el estado del pedido |
+| [H020](https://github.com/migueltovarb/ISWElectiva110202-8/issues/20) | Historial de pedidos |
+| [H021](https://github.com/migueltovarb/ISWElectiva110202-8/issues/21) | Seguimiento del estado del pedido |
+| [H022](https://github.com/migueltovarb/ISWElectiva110202-8/issues/22) | Detalles del pedido |
+| [H023](https://github.com/migueltovarb/ISWElectiva110202-8/issues/23) | Calificación y comentarios de los platos |
+| [H024](https://github.com/migueltovarb/ISWElectiva110202-8/issues/24) | Calificación y comentarios del repartidor |
+| [H025](https://github.com/migueltovarb/ISWElectiva110202-8/issues/25) | Lista de productos |
+| [H026](https://github.com/migueltovarb/ISWElectiva110202-8/issues/26) | Actualización de Producto |
+| [H027](https://github.com/migueltovarb/ISWElectiva110202-8/issues/27) | Añadir Producto |
+| [H028](https://github.com/migueltovarb/ISWElectiva110202-8/issues/28) | Actualización de inventario |
+| [H029](https://github.com/migueltovarb/ISWElectiva110202-8/issues/29) | Visualización de pedidos en tiempo real |
+| [H030](https://github.com/migueltovarb/ISWElectiva110202-8/issues/30) | Filtrado de pedidos por estado |
+| [H031](https://github.com/migueltovarb/ISWElectiva110202-8/issues/31) | Cambio de estado de pedidos |
+| [H032](https://github.com/migueltovarb/ISWElectiva110202-8/issues/32) | Notificación de actualizaciones a clientes |
+| [H033](https://github.com/migueltovarb/ISWElectiva110202-8/issues/33) | Crear promociones |
+| [H034](https://github.com/migueltovarb/ISWElectiva110202-8/issues/34) | Acceso a la gestión de promociones |
+| [H035](https://github.com/migueltovarb/ISWElectiva110202-8/issues/35) | Activación de promociones |
+| [H036](https://github.com/migueltovarb/ISWElectiva110202-8/issues/36) | Modificación de promociones |
+| [H037](https://github.com/migueltovarb/ISWElectiva110202-8/issues/37) | Desactivación de promociones |
+| [H038](https://github.com/migueltovarb/ISWElectiva110202-8/issues/38) | Eliminación de promociones |
+| [H039](https://github.com/migueltovarb/ISWElectiva110202-8/issues/39) | Notificaciones de nuevos pedidos |
 
 ## REQUISITOS FUNCIONALES
 
