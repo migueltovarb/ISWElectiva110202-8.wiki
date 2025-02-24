@@ -108,7 +108,7 @@ Gerentes del proyecto: Buscan estandarizar el desarrollo y facilitar la integrac
 
 **JUSTIFICACION PARA ESTA RESTRICCION**:Garantiza un desarrollo estandarizado, escalable y seguro. Django, React y PostgreSQL ofrecen alto rendimiento, facilidad de mantenimiento y disponibilidad de talento para soporte futuro
 
-###ESCENARIOS DE CALIDAD 
+### ESCENARIOS DE CALIDAD <br>
 SEGURIDAD
 | Id : EC001 | Latencia | Versión | 1.0 |
 |-----|---------|---------|-----|
