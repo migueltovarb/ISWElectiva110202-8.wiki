@@ -1,3 +1,26 @@
+### HISTORIAS DE USUARIO 
+
+| ID | Nombre |
+|----|--------|
+| [H001](https://github.com/migueltovarb/ISWElectiva110202-8/issues/1)  | Creación de cuentas para el restaurante |
+| [H002](https://github.com/migueltovarb/ISWElectiva110202-8/issues/2)  | Inicio de sesión del personal del restaurante |
+| [H003](https://github.com/migueltovarb/ISWElectiva110202-8/issues/3)  | Cierre de sesión para el personal del restaurante |
+| [H004](https://github.com/migueltovarb/ISWElectiva110202-8/issues/4)  | Registro de clientes |
+| [H005](https://github.com/migueltovarb/ISWElectiva110202-8/issues/5)  | Recuperación de la contraseña cliente |
+| [H006](https://github.com/migueltovarb/ISWElectiva110202-8/issues/6)  | Inicio de sesión de clientes |
+| [H007](https://github.com/migueltovarb/ISWElectiva110202-8/issues/7)  | Cierre de sesión clientes |
+| [H008](https://github.com/migueltovarb/ISWElectiva110202-8/issues/8)  | Bloqueo de cuenta por intentos fallidos |
+| [H009](https://github.com/migueltovarb/ISWElectiva110202-8/issues/9)  | Visualización del menú |
+| [H010](https://github.com/migueltovarb/ISWElectiva110202-8/issues/10) | Clasificación del menú |
+| [H011](https://github.com/migueltovarb/ISWElectiva110202-8/issues/11) | Selección tamaño y cocción |
+| [H012](https://github.com/migueltovarb/ISWElectiva110202-8/issues/12) | Adición y eliminación de ingredientes |
+| [H013](https://github.com/migueltovarb/ISWElectiva110202-8/issues/13) | Modificación del carrito de compras |
+| [H014](https://github.com/migueltovarb/ISWElectiva110202-8/issues/14) | Agregar un producto y hacer un pedido |
+| [H015](https://github.com/migueltovarb/ISWElectiva110202-8/issues/15) | Resumen del pedido |
+| [H016](https://github.com/migueltovarb/ISWElectiva110202-8/issues/16) | Métodos de pago |
+| [H017](https://github.com/migueltovarb/ISWElectiva110202-8/issues/17) | Confirmación del pedido |
+| [H018](https://github.com/migueltovarb/ISWElectiva110202-8/issues/18) | Notificación de pedido listo para recoger o enviar |
+| [H019](https://github.com/migueltovarb/ISWElectiva110202-8/issues/19) | Notificación de cambios en el estado del pedido |
 
 ## REQUISITOS FUNCIONALES
 
@@ -67,6 +90,7 @@ El sistema debe enviar notificaciones al cliente en diferentes etapas del proces
 ### 6. Mantenimiento y soporte
 - Actualizaciones frecuentes para corregir errores y mejorar la seguridad.
 - Soporte técnico para clientes y administradores.
+
 
 ### LINK MIRO USERSTORY MAPPING
 https://miro.com/app/board/uXjVIaNe180=/?share_link_id=220942110975
