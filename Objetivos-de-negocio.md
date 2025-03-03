@@ -14,15 +14,14 @@ Mejor experiencia del cliente, proporcionando un sistema intuitivo, rápido y co
 ********************************************************************************************************************************************************
 **RESTRICCIONES DE NEGOCIO**<br>
 *********************************************************************************************************************************************************
-**DESCRIPCION DE LA RESTRICCION** : Aunque la plataforma está disponible 24/7 para realizar pedidos, los tiempos de entrega pueden verse afectados en horarios de alta demanda o por la disponibilidad de repartidores, especialmente en horas nocturnas<br>
+**DESCRIPCION DE LA RESTRICCION** : Debido a la alta demanda entre las 7:00 PM y las 9:00 PM y la disponibilidad limitada de repartidores durante la madrugada (12:00 AM - 3:00 AM), los tiempos de entrega pueden aumentar en un promedio de 15-30 minutos. Además, la disponibilidad de ciertos productos del menú puede verse reducida durante estos periodos<br>
 
-**USUARIOS QUE EXPRESAN LA RESTRICCION**: Clientes que realizan pedidos en horarios de alta demanda o madrugada.
-Administradores del restaurante que gestionan la logística de entrega.
-Repartidores que deben cumplir con los tiempos establecidos.<br>
+**USUARIOS QUE EXPRESAN LA RESTRICCION**: Clientes que realizan pedidos durante las horas pico y la madrugada, potenciales clientes que se abstienen de ordenar debido a los tiempos de espera, administradores del restaurante encargados de la logística, y repartidores.<br>
 
-**JUSTIFICACION PARA RESTRICCION**: Gestión eficiente de entregas: Evita promesas de tiempos de entrega inalcanzables y mantiene expectativas realistas.
-Satisfacción del cliente: Informa a los clientes sobre posibles demoras para reducir frustraciones.
-Optimización operativa: Permite ajustar los tiempos de entrega según la capacidad del restaurante y la disponibilidad del personal.
+**JUSTIFICACION PARA RESTRICCION**: o	Mantener una gestión eficiente de las entregas, evitando promesas de tiempos de entrega inalcanzables que generan frustración en los clientes.
+o	Preservar la satisfacción del cliente, informándoles de manera transparente sobre posibles demoras y ofreciendo alternativas cuando sea posible.
+o	Optimizar la operación del restaurante, permitiendo ajustar los tiempos de entrega según la capacidad de la cocina y la disponibilidad de repartidores, reduciendo en un 20% los reclamos por retrasos."
+.
 *********************************************************************************************************************************************************
 **RESTRICCIONES TECNOLOGICAS**<br>
 *********************************************************************************************************************************************************
