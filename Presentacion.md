@@ -1,3 +1,3 @@
-Proyecto creado por:
-**Yuly Bastidas
-**Valery Rosero 
+Proyecto creado por:<br>
+ Yuly Bastidas<br>
+ Valery Rosero 
