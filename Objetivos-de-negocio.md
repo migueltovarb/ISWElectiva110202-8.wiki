@@ -25,11 +25,12 @@ o	Optimizar la operación del restaurante, permitiendo ajustar los tiempos de en
 *********************************************************************************************************************************************************
 **RESTRICCIONES TECNOLOGICAS**<br>
 *********************************************************************************************************************************************************
-**DESCRIPCION DE LA RESTRICCION**: solo se usara para la creación de la aplicación , Django , React, y para la base de datos usaremos postgre<br>
+**DESCRIPCION DE LA RESTRICCION**: Para el desarrollo de la aplicación, se utilizarán exclusivamente las siguientes tecnologías: Django (framework de backend), React (librería de frontend) y PostgreSQL (base de datos). No se permitirá el uso de otras tecnologías sin aprobación previa del equipo de arquitectura.<br>
 
-**USUARIOS QUE EXPRESAN ESTA RESTRICCION**: Equipo de desarrollo: Define las tecnologías a utilizar para garantizar compatibilidad y mantenimiento.
-Administradores del sistema: Aseguran que la infraestructura sea adecuada para soportar la aplicación.
-Gerentes del proyecto: Buscan estandarizar el desarrollo y facilitar la integración con otros sistemas. <br>
+**USUARIOS QUE EXPRESAN ESTA RESTRICCION**: Gerencia de Tecnología, Equipo de Desarrollo, Administradores del Sistema y Gerentes del Proyecto.. <br>
 
-**JUSTIFICACION PARA ESTA RESTRICCION**:Garantiza un desarrollo estandarizado, escalable y seguro. Django, React y PostgreSQL ofrecen alto rendimiento, facilidad de mantenimiento y disponibilidad de talento para soporte futuro
+**JUSTIFICACION PARA ESTA RESTRICCION**:Garantizar la estandarización del desarrollo, lo que facilita el mantenimiento, la escalabilidad y la integración con otros sistemas.
+Aprovechar la experiencia y el conocimiento del equipo de desarrollo en Django, React y PostgreSQL, lo que optimiza el tiempo de desarrollo y reduce los riesgos.
+Asegurar el alto rendimiento, la seguridad y la disponibilidad de la aplicación, ya que estas tecnologías son reconocidas por su robustez y fiabilidad.
+Facilitar la contratación de personal en un futuro, ya que estas tecnologias son muy demandadas en el mercado laboral.
 *********************************************************************************************************************************************************
