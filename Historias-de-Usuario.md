@@ -61,7 +61,7 @@
 ### 4. Proceso de pedido
 - El cliente debe poder agregar productos al carrito y realizar un pedido seleccionando la opción de recogida o entrega.
 - El sistema debe mostrar un resumen de los productos en el carrito, incluyendo los precios y los impuestos.
-- El cliente debe poder elegir el método de pago (tarjeta de crédito/débito, PayPal, efectivo a la entrega, etc.).
+- El cliente debe poder elegir el método de pago (tarjeta de crédito/débito, Nequi, efectivo a la entrega, etc.).
 
 ### 5. Notificaciones
 El sistema debe enviar notificaciones al cliente en diferentes etapas del proceso de pedido:
