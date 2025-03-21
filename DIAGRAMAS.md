@@ -4,7 +4,8 @@ Diagrama de Contexto
 
 Vista funcional
 
-![image](https://github.com/user-attachments/assets/a8a77d0d-6c88-423c-97ab-ace9abf7d61b)
+![image](https://github.com/user-attachments/assets/cbb56100-7280-4a5b-bef0-0b9d3568335a)
+
 
 Vista de desarrollo 
 
