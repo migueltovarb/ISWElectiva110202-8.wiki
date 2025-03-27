@@ -6,15 +6,13 @@ Vista funcional
 
 ![image](https://github.com/user-attachments/assets/ccbe21e7-4e30-4d29-b2f8-be4d9209ab31)
 
-
-
 Vista de desarrollo 
 
 ![image](https://github.com/user-attachments/assets/8bfb474b-b75a-4bfb-83ff-f63606978d1a)
 
 Vista de despliegue 
 
-![image](https://github.com/user-attachments/assets/826ce917-0bb0-4ec5-97e4-714a5d0d1f36)
+![image](https://github.com/user-attachments/assets/04738338-ab42-4ace-ad6d-467774dbc906)
 
 Diagrama de Información
 
