@@ -8,29 +8,17 @@ SEGURIDAD
 
 
 
-| Id: EC003  | Latencia | Versión | 1.0 |
+| Id: EC002  | Latencia | Versión | 1.0 |
 |-----|---------|---------|-----|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Estándares de la industria (PCI-DSS)| Requerimiento de protección de datos de tarjetas en pagos en línea | Sistema | En operación normal |
 | **Respuesta** | **Medida de respuesta** |
 |  Cumplimiento estricto de los estándares PCI-DSS, asegurando que los datos de las tarjetas sean encriptados y tokenizados para evitar accesos no autorizados. | Menos de 200 ms en procesamiento seguro de pagos.|
 
-ESCALABILIDAD
-| Id : EC004 | Latencia | Versión | 1.0 |
-|-----|---------|---------|-----|
-| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
-| Aumento en la demanda de usuarios  | Necesidad de soportar un gran número de usuarios y pedidos simultáneos | Sistema | En operación normal |
-| **Respuesta** | **Medida de respuesta** |
-|Arquitectura escalable con balanceo de carga y servidores distribuidos para mantener el rendimiento sin degradaciones, incluso bajo alta demanda |Menos de 2 segundos en tiempos de alta demanda.|
 
 DISPONIBILIDAD
 
-| Id EC005 | Latencia | Versión | 1.0 |
-|-----|---------|---------|-----|
-| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
-| Requerimientos del negocio | Necesidad de disponibilidad 24/7 con tiempos de respuesta rápidos | Sistema | En operación normal |
-| **Respuesta** | **Medida de respuesta** |
-| Infraestructura redundante con monitoreo en tiempo real y backups automáticos para garantizar una disponibilidad del 99.9%. | Disponibilidad del 99.99% con recuperación en menos de 5 segundos tras fallas menores. |
+
 
 USABILIDAD 
 
@@ -77,4 +65,4 @@ MANTENIMIENTO Y SOPORTE
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Clientes y administradores  | Solicitud de soporte técnico| Sistema | En operación normal |
 | **Respuesta** | **Medida de respuesta** |
-| Atención a consultas y problemas mediante chat en vivo, correo electrónico y asistencia telefónica, con resolución rápida de incidencias. | Menos de 30 segundos en respuesta inicial a consultas.  |
+| Atención a consultas y problemas mediante  correo electrónico y asistencia telefónica, con resolución rápida de incidencias. | Menos de 30 segundos en respuesta inicial a consultas.  |
