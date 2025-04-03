@@ -4,15 +4,9 @@ SEGURIDAD
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario final | Solicitud de protección de contraseñas y datos personales | Sistema | En operación normal |
 | **Respuesta** | **Medida de respuesta** |
-| Se utiliza cifrado avanzado (por ejemplo, AES-256) para proteger contraseñas y datos personales, garantizando su seguridad durante la transmisión y el almacenamiento. | Menos de 50 ms en autenticación y recuperación de datos.|
+| Se implementa almacenamiento seguro de contraseñas con hashing (bcrypt) y protección de datos personales con cifrado básico. | Procesamiento en menos de 200 ms en autenticación.|
 
 
-| Id: EC002 | Latencia | Versión | 1.0 |
-|-----|---------|---------|-----|
-| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
-| Equipo de prevención de fraudes | Detección de transacciones sospechosas | Sistema | En operación normal |
-| **Respuesta** | **Medida de respuesta** |
-| Implementación de un sistema de monitoreo en tiempo real que detecta y previene transacciones sospechosas, bloqueando pagos no autorizados de inmediato | Menos de 100 ms para bloqueo de transacción sospechosa.|
 
 | Id: EC003  | Latencia | Versión | 1.0 |
 |-----|---------|---------|-----|
@@ -27,7 +21,7 @@ ESCALABILIDAD
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Aumento en la demanda de usuarios  | Necesidad de soportar un gran número de usuarios y pedidos simultáneos | Sistema | En operación normal |
 | **Respuesta** | **Medida de respuesta** |
-|Arquitectura escalable con balanceo de carga y servidores distribuidos para mantener el rendimiento sin degradaciones, incluso bajo alta demanda |Menos de 500 ms en picos de alta demanda.|
+|Arquitectura escalable con balanceo de carga y servidores distribuidos para mantener el rendimiento sin degradaciones, incluso bajo alta demanda |Menos de 2 segundos en tiempos de alta demanda.|
 
 DISPONIBILIDAD
 
