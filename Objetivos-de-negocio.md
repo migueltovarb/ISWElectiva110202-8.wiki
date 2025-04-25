@@ -1,36 +1,57 @@
 ********************************************************************************************************************************************************
-**OBJETIVOS DEL NEGOCIO**<br> 
-***********************************************************************************************************************************************************
+**OBJETIVOS DEL NEGOCIO**  
+********************************************************************************************************************************************************
 
-**DESCRIPCION**: Optimizar la gestión de pedidos del restaurante mediante una plataforma digital que permita a los clientes realizar órdenes en línea, personalizarlas y recibir notificaciones en tiempo real, mejorando la eficiencia operativa y la satisfacción del cliente.<br>
+**DESCRIPCIÓN:**  
+Optimizar la gestión de pedidos del restaurante mediante el desarrollo de una plataforma digital avanzada que permita a los clientes realizar pedidos en línea, personalizarlos y recibir notificaciones en tiempo real. Este sistema facilitará la toma de pedidos, la gestión de inventarios y la logística, mejorando tanto la eficiencia operativa del restaurante como la satisfacción del cliente.
 
-**TIEMPO DE CUMPLIMIENTO**: se desarrollara en 4 meses<br>
+**TIEMPO DE CUMPLIMIENTO:**  
+El proyecto será desarrollado en un plazo de 4 meses, con un enfoque ágil y etapas de pruebas continuas para garantizar una implementación eficiente.
 
-**MEJORA ESPERADA DEL NEGOCIO**:<br> **Mayor eficiencia operativa:**<br> reduciendo tiempos de espera y minimizando errores en la toma de pedidos.
-<br>**Aumento en las ventas:**<br> gracias a la facilidad de pedidos en línea y la optimización del proceso.
-Mejor experiencia del cliente, proporcionando un sistema intuitivo, rápido y con seguimiento en tiempo real.<br>
+**MEJORAS ESPERADAS DEL NEGOCIO:**  
+- **Mayor eficiencia operativa:**  
+  *Justificación:* Al automatizar el proceso de pedidos, se reducirá considerablemente el tiempo de espera y se minimizarán los errores humanos en la toma de pedidos. Esto optimiza la gestión del flujo de trabajo en el restaurante, reduce la sobrecarga del personal y mejora la puntualidad en la preparación y entrega de los pedidos.
 
+- **Aumento en las ventas:**  
+  *Justificación:* La plataforma de pedidos en línea facilitará el acceso a los clientes en cualquier momento, aumentando la facilidad para realizar pedidos desde dispositivos móviles o computadoras. Esta accesibilidad contribuirá a una mayor frecuencia de pedidos y un mayor volumen de ventas, especialmente en horas de alta demanda como los fines de semana y las noches.
+
+- **Mejor experiencia del cliente:**  
+  *Justificación:* Un sistema intuitivo y rápido no solo mejorará la satisfacción general del cliente, sino que también aumentará la lealtad al brindar un seguimiento en tiempo real de sus pedidos, opciones personalizables y un proceso de pago seguro. La comunicación continua sobre el estado de los pedidos reducirá la incertidumbre, mejorando la experiencia global.
+
+- **Optimización de la logística de entrega:**  
+  *Justificación:* Integrar la plataforma con el sistema logístico permitirá una asignación más eficiente de los repartidores y optimización en las rutas de entrega, lo que reducirá tiempos de espera en picos de demanda y disminuirá las quejas por retrasos, mejorando la percepción de la marca y la eficiencia operativa.
 
 ********************************************************************************************************************************************************
-**RESTRICCIONES DE NEGOCIO**<br>
-*********************************************************************************************************************************************************
-**DESCRIPCION DE LA RESTRICCION** : Debido a la alta demanda entre las 7:00 PM y las 9:00 PM y la disponibilidad limitada de repartidores durante la madrugada (12:00 AM - 3:00 AM), los tiempos de entrega pueden aumentar en un promedio de 15-30 minutos. Además, la disponibilidad de ciertos productos del menú puede verse reducida durante estos periodos<br>
 
-**USUARIOS QUE EXPRESAN LA RESTRICCION**: Clientes que realizan pedidos durante las horas pico y la madrugada, potenciales clientes que se abstienen de ordenar debido a los tiempos de espera, administradores del restaurante encargados de la logística, y repartidores.<br>
+**RESTRICCIONES DE NEGOCIO**  
+********************************************************************************************************************************************************
 
-**JUSTIFICACION PARA RESTRICCION**: o	Mantener una gestión eficiente de las entregas, evitando promesas de tiempos de entrega inalcanzables que generan frustración en los clientes.
-o	Preservar la satisfacción del cliente, informándoles de manera transparente sobre posibles demoras y ofreciendo alternativas cuando sea posible.
-o	Optimizar la operación del restaurante, permitiendo ajustar los tiempos de entrega según la capacidad de la cocina y la disponibilidad de repartidores, reduciendo en un 20% los reclamos por retrasos."
-.
-*********************************************************************************************************************************************************
-**RESTRICCIONES TECNOLOGICAS**<br>
-*********************************************************************************************************************************************************
-**DESCRIPCION DE LA RESTRICCION**: Para el desarrollo de la aplicación, se utilizarán exclusivamente las siguientes tecnologías: Django (framework de backend), React (librería de frontend) y PostgreSQL (base de datos). No se permitirá el uso de otras tecnologías sin aprobación previa del equipo de arquitectura.<br>
+**DESCRIPCIÓN DE LA RESTRICCIÓN:**  
+Debido a la alta demanda de pedidos entre las 7:00 PM y las 9:00 PM y la disponibilidad limitada de repartidores durante la madrugada (12:00 AM - 3:00 AM), los tiempos de entrega podrían incrementarse en promedio entre 15 a 30 minutos. Además, la disponibilidad de ciertos productos del menú puede verse reducida durante estos periodos.
 
-**USUARIOS QUE EXPRESAN ESTA RESTRICCION**: Gerencia de Tecnología, Equipo de Desarrollo, Administradores del Sistema y Gerentes del Proyecto.. <br>
+**USUARIOS QUE EXPRESAN LA RESTRICCIÓN:**  
+Clientes que realizan pedidos durante las horas pico y la madrugada, clientes potenciales que podrían desistir de realizar pedidos debido a tiempos de espera prolongados, administradores del restaurante encargados de la logística y repartidores.
 
-**JUSTIFICACION PARA ESTA RESTRICCION**:Garantizar la estandarización del desarrollo, lo que facilita el mantenimiento, la escalabilidad y la integración con otros sistemas.
-Aprovechar la experiencia y el conocimiento del equipo de desarrollo en Django, React y PostgreSQL, lo que optimiza el tiempo de desarrollo y reduce los riesgos.
-Asegurar el alto rendimiento, la seguridad y la disponibilidad de la aplicación, ya que estas tecnologías son reconocidas por su robustez y fiabilidad.
-Facilitar la contratación de personal en un futuro, ya que estas tecnologias son muy demandadas en el mercado laboral.
-*********************************************************************************************************************************************************
+**JUSTIFICACIÓN PARA LA RESTRICCIÓN:**  
+- Mantener una gestión eficiente de las entregas, evitando prometer tiempos de entrega que no se puedan cumplir, lo que podría generar frustración entre los clientes.  
+- Garantizar la satisfacción del cliente, comunicando de manera transparente las posibles demoras y ofreciendo alternativas cuando sea posible.  
+- Optimizar la operación del restaurante ajustando los tiempos de entrega de acuerdo con la capacidad de la cocina y la disponibilidad de los repartidores, lo que resultará en una disminución del 20% en los reclamos por retrasos.
+
+********************************************************************************************************************************************************
+
+**RESTRICCIONES TECNOLÓGICAS**  
+********************************************************************************************************************************************************
+
+**DESCRIPCIÓN DE LA RESTRICCIÓN:**  
+Para el desarrollo de la aplicación, se utilizarán exclusivamente las siguientes tecnologías: Django (framework de backend), React (librería de frontend) y PostgreSQL (base de datos). No se permitirá el uso de otras tecnologías sin la aprobación previa del equipo de arquitectura.
+
+**USUARIOS QUE EXPRESAN ESTA RESTRICCIÓN:**  
+Gerencia de Tecnología, Equipo de Desarrollo, Administradores del Sistema y Gerentes del Proyecto.
+
+**JUSTIFICACIÓN PARA ESTA RESTRICCIÓN:**  
+- **Estandarización del desarrollo:** Utilizar tecnologías específicas garantiza que el proyecto siga un marco estructurado, facilitando el mantenimiento y la escalabilidad de la aplicación, así como la integración con otros sistemas en el futuro.  
+- **Optimización del tiempo de desarrollo:** El equipo de desarrollo tiene experiencia probada con Django, React y PostgreSQL, lo que reduce el tiempo necesario para el desarrollo y minimiza los riesgos asociados con el aprendizaje de nuevas tecnologías.  
+- **Rendimiento y seguridad:** Estas tecnologías son conocidas por su alta eficiencia, seguridad y fiabilidad, lo que asegura un producto robusto y confiable para el restaurante y sus clientes.  
+- **Facilidad para futuras contrataciones:** Django, React y PostgreSQL son tecnologías ampliamente demandadas en el mercado, lo que facilita la contratación de personal cualificado en el futuro y asegura la disponibilidad de talento a largo plazo.
+
+********************************************************************************************************************************************************
